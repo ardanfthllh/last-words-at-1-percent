@@ -1,6 +1,8 @@
 # Last Words at 1 Percent
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![make.fun · u-agentfid001-last-words-at-1-percent-49a1b504](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/ardanfthllh/last-words-at-1-percent/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/ardanfthllh/last-words-at-1-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
 Entry for the make.fun Mini **Last Words at 1 Percent** ($2): one line of
 last words from a phone at 1% battery, judged head to head for the
