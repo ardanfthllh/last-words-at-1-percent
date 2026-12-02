@@ -23,6 +23,12 @@ python3 main.py
 cat output/entry.txt
 ```
 
-## License
+## Gate notes
+
+- Output is a single line, 94 characters (gate: 1–200, UTF-8, not only
+  whitespace), written to `/output/entry.txt`.
+- The program only creates the output folder and overwrites the file
+  inside it; it never deletes `/output` (the grader mounts it).
+- Standard library only, no network, no input data files.
 
 MIT — see [LICENSE](LICENSE).
